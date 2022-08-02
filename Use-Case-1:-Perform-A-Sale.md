@@ -1,0 +1,1 @@
+The activities that are covered by this use case is making a sale with any number of items.
